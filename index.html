@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Veterinaria Piti Pet Panamá | A Domicilio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Veterinaria Piti Pet Panamá - Vacunación, consultas y peluquería canina a domicilio en la ciudad de Panamá." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pink-main: #ff9ec4;
+      --pink-dark: #e75a88;
+      --pink-soft: #ffe5f0;
+      --yellow: #ffd45f;
+      --blue: #4a90e2;
+      --text-dark: #3b2b3d;
+      --bg: #fff9fc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text-dark);
+      line-height: 1.5;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 249, 252, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #ffd6ea;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.8rem 0;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .logo-circle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 20%, #fff 0, #ffe1ef 40%, #ff9ec4 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-text span:first-child {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .logo-text span:last-child {
+      font-size: 0.8rem;
+      color: #7d5b82;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      padding: 0.4rem 0.7rem;
+      border-radius: 999px;
+      transition: background 0.2s, color 0.2s, transform 0.1s;
+    }
+
+    .nav-links a:hover {
+      background: var(--pink-soft);
+      color: var(--pink-dark);
+      transform: translateY(-1px);
+    }
+
+    .nav-cta {
+      background: var(--pink-dark);
+      color: white !important;
+      font-weight: 600;
+      box-shadow: 0 5px 15px rgba(231, 90, 136, 0.4);
+    }
+
+    /* Hero */
+
+    .hero {
+      padding: 3rem 0 2.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-left h1 {
+      font-size: clamp(2.1rem, 3vw, 2.7rem);
+      margin-bottom: 0.8rem;
+      color: var(--pink-dark);
+    }
+
+    .hero-left p.lead {
+      font-size: 0.98rem;
+      margin-bottom: 1.2rem;
+      color: #6d526f;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .badge {
+      font-size: 0.78rem;
+      background: var(--pink-soft);
+      border-radius: 999px;
+      padding: 0.3rem 0.7rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 0.6rem 1.2rem;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-weight: 600;
+      transition: transform 0.1s, box-shadow 0.1s, background 0.2s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--pink-dark), #ff8fb7);
+      color: white;
+      box-shadow: 0 8px 18px rgba(231, 90, 136, 0.5);
+    }
+
+    .btn-secondary {
+      background: white;
+      border: 1px solid #ffd1ea;
+      color: var(--pink-dark);
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+    }
+
+    .hero-note {
+      font-size: 0.8rem;
+      color: #8b6b90;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .hero-right {
+      position: relative;
+    }
+
+    .hero-card {
+      position: relative;
+      padding: 1.5rem 1.2rem;
+      border-radius: 24px;
+      background: radial-gradient(circle at 0% 0%, #fff 0, #ffe3f0 45%, #ff9ec4 100%);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+    }
+
+    .hero-pet-img {
+      width: 100%;
+      max-width: 260px;
+      margin: 0 auto;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.7);
+      padding: 0.8rem;
+    }
+
+    .hero-card h2 {
+      margin-top: 1rem;
+      font-size: 1.05rem;
+      text-align: center;
+      color: #fff;
+    }
+
+    .hero-card p {
+      font-size: 0.8rem;
+      text-align: center;
+      color: #fff;
+      opacity: 0.9;
+      margin-bottom: 0.7rem;
+    }
+
+    .hero-card .whatsapp-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9);
+      font-size: 0.8rem;
+      color: #128c7e;
+    }
+
+    .hero-bubble {
+      position: absolute;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: var(--yellow);
+      top: -18px;
+      right: -10px;
+      opacity: 0.9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      text-align: center;
+      padding: 0.5rem;
+    }
+
+    /* Sections */
+
+    section {
+      padding: 2.5rem 0;
+    }
+
+    section:nth-of-type(odd) {
+      background: #ffffff;
+    }
+
+    section:nth-of-type(even) {
+      background: var(--pink-soft);
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .section-title h2 {
+      font-size: 1.4rem;
+      margin-bottom: 0.3rem;
+      color: var(--pink-dark);
+    }
+
+    .section-title p {
+      font-size: 0.9rem;
+      color: #7b5c82;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 1.2rem;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+      border: 1px solid #ffe0f0;
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+      color: var(--pink-dark);
+    }
+
+    .card p {
+      font-size: 0.85rem;
+      color: #6a526f;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.6rem;
+    }
+
+    .chip {
+      font-size: 0.75rem;
+      padding: 0.3rem 0.6rem;
+      border-radius: 999px;
+      background: var(--pink-soft);
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .about-highlight {
+      font-weight: 600;
+      color: var(--pink-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .about p {
+      font-size: 0.9rem;
+      margin-bottom: 0.7rem;
+      color: #6b536f;
+    }
+
+    .about-list {
+      list-style: none;
+      font-size: 0.88rem;
+      margin-top: 0.5rem;
+    }
+
+    .about-list li {
+      margin-bottom: 0.3rem;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .about-card {
+      background: white;
+      border-radius: 20px;
+      padding: 1.4rem 1.2rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+      border: 1px solid #ffd8ec;
+    }
+
+    .about-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .about-card p {
+      font-size: 0.85rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 0.7rem;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.4rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      background: var(--pink-soft);
+    }
+
+    .social-pill span.icon {
+      font-size: 1rem;
+    }
+
+    /* Booking */
+
+    .booking {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 2rem;
+    }
+
+    .booking-text p {
+      font-size: 0.9rem;
+      color: #6a526f;
+      margin-bottom: 0.8rem;
+    }
+
+    .booking-steps {
+      list-style: none;
+      font-size: 0.85rem;
+      margin-top: 0.4rem;
+    }
+
+    .booking-steps li {
+      margin-bottom: 0.35rem;
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .booking-steps span.num {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--pink-soft);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--pink-dark);
+      margin-top: 0.1rem;
+    }
+
+    form {
+      background: white;
+      border-radius: 20px;
+      padding: 1.3rem 1.2rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+      border: 1px solid #ffd8ec;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.8rem;
+    }
+
+    .form-group {
+      margin-bottom: 0.8rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.8rem;
+      margin-bottom: 0.2rem;
+      color: #7c5a82;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid #ffd2ea;
+      padding: 0.45rem 0.7rem;
+      font-size: 0.85rem;
+      font-family: inherit;
+      outline: none;
+      background: #fff;
+      transition: border 0.15s, box-shadow 0.15s;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--pink-dark);
+      box-shadow: 0 0 0 2px rgba(231, 90, 136, 0.15);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .form-note {
+      font-size: 0.75rem;
+      color: #8d6a93;
+      margin-top: 0.3rem;
+    }
+
+    /* Contact / footer */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 1.6rem;
+      align-items: center;
+    }
+
+    .contact-item {
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    footer {
+      padding: 1.2rem 0;
+      background: #2e1e32;
+      color: #f7e9fb;
+      font-size: 0.78rem;
+    }
+
+    footer .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.8rem;
+      align-items: center;
+    }
+
+    footer a {
+      color: #ffd6f2;
+      text-decoration: underline;
+      text-decoration-style: dotted;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 900px) {
+      .hero,
+      .about,
+      .booking,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero {
+        padding-top: 2.2rem;
+      }
+
+      .hero-right {
+        order: -1;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6rem;
+      }
+
+      .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .grid-3 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .form-row {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <div class="container">
+      <nav class="nav">
+        <div class="logo-wrap">
+          <div class="logo-circle">🐶</div>
+          <div class="logo-text">
+            <span>Vet Piti Pet</span>
+            <span>Al servicio de tus patas</span>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#servicios">Servicios</a>
+          <a href="#productos">Productos</a>
+          <a href="#nosotros">Quiénes somos</a>
+          <a href="#citas">Sacar cita</a>
+          <a href="#contacto" class="nav-cta">WhatsApp</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-left">
+          <h1>Veterinaria Piti Pet Panamá</h1>
+          <p class="lead">
+            Veterinaria preventiva, vacunación, peluquería y consultas <strong>a domicilio</strong> en la ciudad de Panamá.
+            Nos acercamos a tu casa para cuidar a tu peludito con calma y sin estrés.
+          </p>
+
+          <div class="hero-badges">
+            <span class="badge">✅ Veterinaria preventiva</span>
+            <span class="badge">💉 Vacunación a domicilio</span>
+            <span class="badge">✂️ Peluquería canina</span>
+            <span class="badge">🏠 Consultas en casa</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#citas" class="btn btn-primary">
+              Agendar cita en línea
+            </a>
+            <a href="https://wa.me/50762576609?text=Hola%20Vet%20Piti%20Pet%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota."
+               class="btn btn-secondary" target="_blank" rel="noopener">
+              WhatsApp directo
+            </a>
+          </div>
+
+          <p class="hero-note">
+            🐾 Atendemos perros y gatos. Servicio a domicilio en Ciudad de Panamá.
+          </p>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-card">
+            <!-- Aquí podrías poner una foto real de la veterinaria o una mascota -->
+            <div class="hero-pet-img">
+              <!-- Imagen de ejemplo con fondo sólido rosa, reemplazar por foto real -->
+              <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="240" height="160" rx="70" fill="#ffc6dd" />
+                <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle" font-size="18" fill="#ffffff" font-family="Poppins, sans-serif">
+                  Foto de tu
+                </text>
+                <text x="50%" y="68%" dominant-baseline="middle" text-anchor="middle" font-size="18" fill="#ffffff" font-family="Poppins, sans-serif">
+                  mascota aquí
+                </text>
+              </svg>
+            </div>
+            <h2>Tu mascota, en manos cariñosas</h2>
+            <p>Agenda tu visita y nosotros llegamos con todo lo necesario.</p>
+            <div class="whatsapp-chip">
+              <span>💬 WhatsApp:</span>
+              <strong>6257-6609</strong>
+            </div>
+            <div class="hero-bubble">
+              💗
+              <br />
+              Más de 10k
+              <br />
+              amigos en IG
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+      <div class="container">
+        <div class="section-title">
+          <h2>Servicios a domicilio</h2>
+          <p>Cuidamos a tu mascota con el mismo amor con el que tú lo haces.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Veterinaria preventiva 🩺</h3>
+            <p>
+              Controles periódicos, chequeos generales y revisión completa para detectar a tiempo cualquier problema de salud.
+            </p>
+            <div class="chip-list">
+              <span class="chip">Examen físico</span>
+              <span class="chip">Control de peso</span>
+              <span class="chip">Asesoría nutricional</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Vacunación a domicilio 💉</h3>
+            <p>
+              Aplicamos el esquema de vacunas de tu perro o gato en la comodidad de tu hogar, siguiendo las recomendaciones del médico veterinario.
+            </p>
+            <div class="chip-list">
+              <span class="chip">Esquema completo</span>
+              <span class="chip">Recordatorio de refuerzos</span>
+              <span class="chip">Tarjeta de vacunas</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Peluquería canina ✂️</h3>
+            <p>
+              Baños, corte de pelo, corte de uñas y limpieza de oídos sin que tu mascota tenga que salir de casa.
+            </p>
+            <div class="chip-list">
+              <span class="chip">Baño medicado</span>
+              <span class="chip">Corte higiénico</span>
+              <span class="chip">Perfume y pañoleta</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos">
+      <div class="container">
+        <div class="section-title">
+          <h2>Productos para consentirlos</h2>
+          <p>Snacks, premios y cuidados que complementan la salud de tu peludito.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Snacks saludables 🦴</h3>
+            <p>
+              Premios tipo “pavitas de pollo” y otras golosinas de alta calidad para reforzar el entrenamiento y el buen comportamiento.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Cuidado diario 🧴</h3>
+            <p>
+              Shampoo, productos para limpieza de oídos, cuidado dental y más, recomendados por nuestro equipo veterinario.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Accesorios 🐕‍🦺</h3>
+            <p>
+              Collares, correas, camas y otros accesorios seleccionados para la comodidad y seguridad de tu mascota.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros">
+      <div class="container">
+        <div class="section-title">
+          <h2>Quiénes somos</h2>
+          <p>Un equipo de veterinarios que ama a los animales tanto como tú.</p>
+        </div>
+        <div class="about">
+          <div>
+            <p class="about-highlight">
+              En Vet Piti Pet Panamá creemos que cada visita debe ser una experiencia tranquila y amorosa para tu mascota.
+            </p>
+            <p>
+              Por eso, llevamos la atención veterinaria hasta tu hogar. Evitamos el estrés del transporte,
+              de las salas de espera y de los ruidos, para que tu peludito se sienta seguro en su propio espacio.
+            </p>
+            <p>
+              Trabajamos con agenda programada y enfocada en medicina preventiva, educación al tutor
+              y seguimiento cercano de cada caso.
+            </p>
+            <ul class="about-list">
+              <li>💗 Atención personalizada para cada familia.</li>
+              <li>📍 Servicio a domicilio en Ciudad de Panamá.</li>
+              <li>📲 Comunicación directa por WhatsApp para dudas rápidas.</li>
+            </ul>
+          </div>
+          <div class="about-card">
+            <h3>Nuestras redes sociales</h3>
+            <p>Síguenos para ver tips, mitos frecuentes, casos reales y promociones.</p>
+            <div class="social-row">
+              <a class="social-pill" href="#" target="_blank" rel="noopener">
+                <span class="icon">📸</span>
+                <span>@vetpitipet</span>
+              </a>
+              <a class="social-pill" href="#" target="_blank" rel="noopener">
+                <span class="icon">📘</span>
+                <span>Veterinaria Piti Pet Panamá</span>
+              </a>
+              <span class="social-pill">
+                <span class="icon">💬</span>
+                <span>WhatsApp: 6257-6609</span>
+              </span>
+            </div>
+            <p class="form-note" style="margin-top:0.7rem;">
+              <strong>Tip:</strong> aquí puedes colocar los links reales de Instagram, Facebook y cualquier otra red que maneje la veterinaria.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CITAS -->
+    <section id="citas">
+      <div class="container">
+        <div class="section-title">
+          <h2>Saca tu cita en línea</h2>
+          <p>
+            Llena el formulario y te contactaremos por WhatsApp para confirmar la hora y el servicio.
+          </p>
+        </div>
+        <div class="booking">
+          <div class="booking-text">
+            <p>
+              Sabemos que tu tiempo es valioso. En pocos pasos puedes agendar tu cita y nosotros
+              nos encargamos del resto.
+            </p>
+            <ul class="booking-steps">
+              <li><span class="num">1</span>Completa tus datos y los de tu mascota.</li>
+              <li><span class="num">2</span>Elige el servicio que necesitas y un rango de fecha.</li>
+              <li><span class="num">3</span>Haz clic en “Enviar por WhatsApp”.</li>
+              <li><span class="num">4</span>Te responderemos para confirmar la cita y resolver dudas.</li>
+            </ul>
+            <p style="margin-top:0.8rem;font-size:0.85rem;color:#7b5c82;">
+              Todo el proceso se realiza por WhatsApp, sin apps complicadas ni registros largos.
+            </p>
+          </div>
+          <div>
+            <form id="booking-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nombre">Tu nombre</label>
+                  <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required />
+                </div>
+                <div class="form-group">
+                  <label for="telefono">Teléfono / WhatsApp</label>
+                  <input type="tel" id="telefono" name="telefono" placeholder="Ej. 6257-6609" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="mascota">Nombre de tu mascota</label>
+                  <input type="text" id="mascota" name="mascota" placeholder="Ej. Luna, Max..." />
+                </div>
+                <div class="form-group">
+                  <label for="tipo">Tipo de mascota</label>
+                  <select id="tipo" name="tipo">
+                    <option value="">Selecciona una opción</option>
+                    <option value="Perro">Perro</option>
+                    <option value="Gato">Gato</option>
+                    <option value="Otro">Otro</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="servicio">Servicio</label>
+                  <select id="servicio" name="servicio">
+                    <option value="">Selecciona un servicio</option>
+                    <option value="Consulta general">Consulta general</option>
+                    <option value="Vacunación">Vacunación</option>
+                    <option value="Peluquería canina">Peluquería canina</option>
+                    <option value="Control preventivo">Control preventivo</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="fecha">Fecha tentativa</label>
+                  <input type="date" id="fecha" name="fecha" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="mensaje">Comentarios adicionales</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Cuenta brevemente qué necesita tu mascota."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:0.4rem;">
+                Enviar solicitud por WhatsApp
+              </button>
+              <p class="form-note">
+                Al hacer clic, se abrirá una conversación en WhatsApp con el resumen de tu solicitud listo para enviar.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <div class="container">
+        <div class="section-title">
+          <h2>Contacto</h2>
+          <p>Estamos listos para consentir a tu peludito.</p>
+        </div>
+        <div class="contact-grid">
+          <div>
+            <div class="contact-item">
+              <span>📍</span>
+              <span>Ciudad de Panamá – Atención a domicilio.</span>
+            </div>
+            <div class="contact-item">
+              <span>📞</span>
+              <span>WhatsApp: <strong>6257-6609</strong></span>
+            </div>
+            <div class="contact-item">
+              <span>📧</span>
+              <span>Correo: <strong>info@vetpitipet.com</strong> (ejemplo)</span>
+            </div>
+            <div class="contact-item">
+              <span>⏰</span>
+              <span>Horarios: Lun–Sáb, 9:00 a.m. – 6:00 p.m.</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>También en redes</h3>
+            <p style="font-size:0.85rem;margin-bottom:0.6rem;">
+              En nuestras redes compartimos consejos de salud, campañas de vacunación,
+              promociones y días especiales para tu mascota.
+            </p>
+            <div class="social-row">
+              <a class="social-pill" href="#" target="_blank" rel="noopener">
+                <span class="icon">📸</span>
+                <span>@vetpitipet</span>
+              </a>
+              <a class="social-pill" href="#" target="_blank" rel="noopener">
+                <span class="icon">📘</span>
+                <span>Veterinaria Piti Pet Panamá</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2025 Vet Piti Pet Panamá. Todos los derechos reservados.</span>
+      <span>Diseño demo de landing page – personalizable para la clínica.</span>
+    </div>
+  </footer>
+
+  <script>
+    // Ajusta este número al WhatsApp real de la veterinaria (incluye código de país, sin signos + ni guiones)
+    const WHATSAPP_NUMBER = "50762576609";
+
+    document.getElementById("booking-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const nombre = document.getElementById("nombre").value.trim();
+      const telefono = document.getElementById("telefono").value.trim();
+      const mascota = document.getElementById("mascota").value.trim();
+      const tipo = document.getElementById("tipo").value;
+      const servicio = document.getElementById("servicio").value;
+      const fecha = document.getElementById("fecha").value;
+      const mensajeExtra = document.getElementById("mensaje").value.trim();
+
+      let texto = "Hola Vet Piti Pet, quiero agendar una cita.%0A%0A";
+      texto += "*Nombre:* " + (nombre || "No indicado") + "%0A";
+      texto += "*Teléfono:* " + (telefono || "No indicado") + "%0A";
+      texto += "*Mascota:* " + (mascota || "No indicado") + "%0A";
+      texto += "*Tipo:* " + (tipo || "No indicado") + "%0A";
+      texto += "*Servicio:* " + (servicio || "No indicado") + "%0A";
+      texto += "*Fecha tentativa:* " + (fecha || "No indicada") + "%0A";
+      texto += "*Comentarios:* " + (mensajeExtra || "Ninguno") + "%0A";
+
+      const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + texto;
+      window.open(url, "_blank");
+    });
+  </script>
+</body>
+</html>
